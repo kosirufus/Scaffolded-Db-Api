@@ -27,7 +27,8 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
-app.UseHttpsRedirection();
+// The line "app.UseHttpsRedirection();" is commented out, which means that the application will not automatically redirect HTTP requests to HTTPS. If you want to enable HTTPS redirection, you can uncomment this line.
+//app.UseHttpsRedirection();
 
 app.UseAuthorization();
 

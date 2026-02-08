@@ -17,9 +17,10 @@ public partial class UserDbContext : DbContext
     }
 
     public virtual DbSet<User> Users { get; set; }
+    
 
-    protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        => optionsBuilder.UseMySql("name=DefaultConnection", Microsoft.EntityFrameworkCore.ServerVersion.Parse("8.0.44-mysql"));
+    //protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+      //  => optionsBuilder.UseMySql("name=DefaultConnection", Microsoft.EntityFrameworkCore.ServerVersion.Parse("8.0.44-mysql"));
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
