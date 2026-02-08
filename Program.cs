@@ -14,8 +14,8 @@ builder.Services.AddDbContextPool<UserDbContext>(options =>
     options.UseMySql(
         builder.Configuration.GetConnectionString("DefaultConnection"),
         ServerVersion.AutoDetect(builder.Configuration.GetConnectionString("DefaultConnection"))
-    )
-);
+    ));
+builder.Services.AddScoped<IUser, UserService>();
 
 
 var app = builder.Build();
