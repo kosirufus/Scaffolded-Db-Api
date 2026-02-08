@@ -1,0 +1,6 @@
+@ScaffoldedDbApi_HostAddress = http://localhost:5135
+
+GET {{ScaffoldedDbApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
